@@ -10,6 +10,8 @@
 | [`checks/CLAUDE.md`](checks/CLAUDE.md) | 給 Claude Code 的總檢查規則，重點是「AI 不替我讀官方數字」 |
 | [`.claude/skills/manual-review/SKILL.md`](.claude/skills/manual-review/SKILL.md) | 人工複核的 Skill：抽樣、開 FIA 官方 PDF、盲核、記錄、更新網頁標籤 |
 | [`docs/07_揭露書引導問題_總檢查.md`](docs/07_揭露書引導問題_總檢查.md) | 寫 AI 揭露書前自己回答的引導問題（揭露書本身由我本人撰寫） |
+| [`docs/07_AI揭露書_總檢查.md`](docs/07_AI揭露書_總檢查.md) | 我的 AI 揭露書（本人撰寫） |
+| [`docs/ai_logs/reviewer/`](docs/ai_logs/reviewer/) | 和 Claude Code 的對話匯出（已遮蔽 email 和電腦使用者名稱） |
 
 - 小組儲存庫：https://github.com/aafe9222-maker/f1-pitstop-strategy
 - 成果網頁：https://aafe9222-maker.github.io/f1-pitstop-strategy/
